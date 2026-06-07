@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Sports | Gear Up</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <nav class="navbar navbar-expand-lg sticky-top dynamic-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase tracking-wider" href="#">
+                <span class="text-danger">Apex</span>Sports
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="theme-toggle" class="btn btn-outline-danger btn-sm rounded-circle">
+                            <i class="bi bi-sun-fill" id="theme-icon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center text-lg-start">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="badge bg-danger mb-3 px-3 py-2 text-uppercase fw-semibold tracking-wider">New Season Arrival</span>
+                    <h1 class="display-3 fw-black text-uppercase mb-3">Elevate <br><span class="text-gradient">Your Game</span></h1>
+                    <p class="lead mb-4 opacity-75">Discover premium shoes, caps, professional cricket bats, and elite gear designed to push your limits.</p>
+                    <a href="#products" class="btn btn-danger btn-lg px-4 me-3 fw-bold text-uppercase">Explore Collection</a>
+                </div>
+             
+                <div class="col-lg-6 d-none d-lg-block">
+    <div class="hero-image-overlay overflow-hidden rounded-4">
+        <img src="./top.jpg" class="w-100 h-100 object-fit-cover" alt="Apex Sports Gear">
+    </div>
+</div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-uppercase tracking-wide">Featured <span class="text-danger">Products</span></h2>
+                <div class="heading-line mx-auto"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" class="product-img" alt="Premium Running Shoes">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Footwear</span>
+                            <h5 class="card-title fw-bold">UltraLight Pro Sneakers</h5>
+                            <p class="card-text text-muted small">High-performance running shoes with breathability.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$120.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="./1.jpg" class="product-img" alt="Aero Snapback Cap">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Apparel</span>
+                            <h5 class="card-title fw-bold">AeroFit Sports Cap</h5>
+                            <p class="card-text text-muted small">Moisture-wicking fabric perfect for outdoor training.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$25.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="./bat.jpg" class="product-img" alt="English Willow Bat">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Cricket</span>
+                            <h5 class="card-title fw-bold">Pro Grade Willow Bat</h5>
+                            <p class="card-text text-muted small">Handcrafted grade-1 English willow with massive sweet spot.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$299.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=600&auto=format&fit=crop" class="product-img" alt="Leather Ball Pack">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Cricket</span>
+                            <h5 class="card-title fw-bold">Test Match Leather Ball</h5>
+                            <p class="card-text text-muted small">Four-piece genuine leather alum tanned match ball.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$35.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=600&auto=format&fit=crop" class="product-img" alt="Cricket Spikes">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Footwear</span>
+                            <h5 class="card-title fw-bold">All-Rounder Spike Shoes</h5>
+                            <p class="card-text text-muted small">Maximum grip spikes designed for turf and hard tracks.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$145.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="watch.jpg" class="product-img" alt="Smart Fitness Band">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Gear</span>
+                            <h5 class="card-title fw-bold">Apex Pulse Smartwatch</h5>
+                            <p class="card-text text-muted small">Real-time heart rate monitoring and sports tracking tracks.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$89.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="./kitbag.jpg " class="product-img" alt="Sports Kit Bag">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Accessories</span>
+                            <h5 class="card-title fw-bold">Pro Duffle Kit Bag</h5>
+                            <p class="card-text text-muted small">Heavy duty nylon bag with separate shoe compartment.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$65.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="./gloves.jpg" class="product-img" alt="Batting Gloves">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Cricket</span>
+                            <h5 class="card-title fw-bold">AeroShield Batting Gloves</h5>
+                            <p class="card-text text-muted small">High density foam protection with sheep skin palm.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$40.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 product-card">
+                        <div class="product-img-container">
+                            <img src="./cones.jpg" class="product-img" alt="Agility Training Cones">
+                        </div>
+                        <div class="card-body">
+                            <span class="text-danger text-uppercase fw-bold d-block mb-1 small">Gear</span>
+                            <h5 class="card-title fw-bold">Agility Marker Cones (Set of 10)</h5>
+                            <p class="card-text text-muted small">High visibility durable flexible cones for field drills.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="fs-5 fw-bold">$15.00</span>
+                                <button class="btn btn-sm btn-outline-danger"><i class="bi bi-cart-plus me-1"></i> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer-section pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold text-uppercase mb-3 text-white"><span class="text-danger">Apex</span>Sports</h5>
+                    <p class="opacity-75 small">Your premium destination for elite sportswear and professional-grade cricket gear. Elevating athletic potential worldwide.</p>
+                    <div class="d-flex gap-3 social-links mt-3">
+                        <a href="#" class="text-white opacity-75"><i class="bi bi-facebook fs-5"></i></a>
+                        <a href="#" class="text-white opacity-75"><i class="bi bi-instagram fs-5"></i></a>
+                        <a href="#" class="text-white opacity-75"><i class="bi bi-youtube fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold text-uppercase mb-3 text-white">Quick Links</h5>
+                    <ul class="list-unstyled footer-links opacity-75 small">
+                        <li class="mb-2"><a href="#home" class="text-decoration-none text-white">Home</a></li>
+                        <li class="mb-2"><a href="#products" class="text-decoration-none text-white">Featured Products</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="fw-bold text-uppercase mb-3 text-white">Contact Details</h5>
+                    <ul class="list-unstyled footer-contact-details opacity-75 small">
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="bi bi-geo-alt-fill text-danger me-2 fs-5"></i>
+                            <span>Main Stadium Road, Karachi, Pakistan</span>
+                        </li>
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone-fill text-danger me-2 fs-5"></i>
+                            <span>+92 300 1234567</span>
+                        </li>
+                        <li class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope-fill text-danger me-2 fs-5"></i>
+                            <span>support@apexsports.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 opacity-25 border-light">
+            <div class="text-center opacity-50 small mt-3">
+                <p>&copy; 2026 Apex Sports. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
